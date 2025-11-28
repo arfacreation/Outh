@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Dashboard</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #a78bfa, #6d28d9);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.header {
+    width: 100%;
+    padding: 15px 30px;
+    background: linear-gradient(90deg, #727272, #444c56);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    color: white;
+}
+
+.header .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header .logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.header .logo h1 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.header .nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 20px;
+    transition: 0.2s;
+}
+
+.header .nav a:hover {
+    text-decoration: underline;
+    color: #ffe;
+}
+
+
+.app-title {
+    margin-top: 20px;
+}
+
+.app-title h2 {
+    color: white;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.user-card {
+    background: white;
+    margin-top: 30px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 280px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.user-card .avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.user-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.user-card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.user-card .btn {
+    padding: 10px 15px;
+    background: #24292e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.user-card .btn:hover {
+    background: #111;
+}
+
+</style>
+</head>
+<body>
+
+
+<header class="header">
+    <div class="logo">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub Logo">
+        <h1>GitHub is Awesome</h1>
+    </div>
+    <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Profile</a>
+        <a href="#">Settings</a>
+    </nav>
+</header>
+
+<section class="app-title">
+    <h2>Welcome to My GitHub App</h2>
+</section>
+
+<section class="user-card">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="Profile" class="avatar">
+    <h3 id="userName">User Name</h3>
+    <p id="userEmail">user@example.com</p>
+    <button id="logoutBtn" class="btn">Logout</button>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="github.js"></script>
+<script>
+document.getElementById("logoutBtn").addEventListener("click", async ()=>{
+    window.location.href="index.html"
+})
+</script>
+
+</body>
+</html>
